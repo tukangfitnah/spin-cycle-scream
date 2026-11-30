@@ -7,6 +7,8 @@ no randomness, no third-party packages. Two runs write byte-identical
 output (the line plus one trailing newline, 127 bytes).
 """
 
+# Output contract: entry.txt holds the line plus one trailing newline (127 bytes total).
+
 import os
 from pathlib import Path
 
